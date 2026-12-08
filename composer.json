@@ -9,7 +9,7 @@
 		"automattic/jetpack-composer-plugin": "^5.0.1",
 		"automattic/jetpack-config": "^4.0.1",
 		"automattic/jetpack-connection": "^9.20.1",
-		"automattic/jetpack-sync": "^5.7.3"
+		"automattic/jetpack-sync": "^5.8.0-alpha"
 	},
 	"autoload": {
 		"classmap": [
