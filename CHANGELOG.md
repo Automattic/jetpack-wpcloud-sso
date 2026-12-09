@@ -26,6 +26,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Keep the progress indicator on screen after clicking Restore Connection until the redirect to WordPress.com.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Show connection owner names containing characters like & correctly.
+- Fix the hidden code field on the Two-Factor plugin's login step.
 - Show the login form instead of a fatal error when the login URL carries a malformed `redirect_to` parameter.
 
 ## 0.1.0 - 2026-10-15
