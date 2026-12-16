@@ -3,7 +3,7 @@
  *
  * Plugin Name: Jetpack_WPCloud_SSO
  * Description: Hack-n-slash plugin.
- * Version: 0.2.0
+ * Version: 0.2.1-alpha
  * Author: Automattic
  * Author URI: https://jetpack.com/
  * License: GPLv2 or later
