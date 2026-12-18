@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Connection: Show the site as disconnected on the Connectors card as soon as disconnecting it succeeds.
+
 ### Fixed
 - Connection: Improve the security of requests to WordPress.com.
 
