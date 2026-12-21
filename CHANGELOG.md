@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Connection: Improve the security of requests to WordPress.com.
+- Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
 
 ## 0.2.0 - 2026-12-10
 ### Added
