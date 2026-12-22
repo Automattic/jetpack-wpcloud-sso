@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Connection: Explain in Site Health when WordPress.com gets an unexpected response from the site, instead of offering a reconnect that cannot fix it.
 - Connection: Show the site as disconnected on the Connectors card as soon as disconnecting it succeeds.
 
 ### Fixed
